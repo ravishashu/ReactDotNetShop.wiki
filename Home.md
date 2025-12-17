@@ -2,11 +2,11 @@
 use https://vite.dev/guide/
 to install React 
 
-npm create vite@latest
+`npm create vite@latest`
 
 Install
 cd my-project
 
-npm install
-// will run application
-npm run dev 
+`npm install`
+will run application
+`npm run dev `
